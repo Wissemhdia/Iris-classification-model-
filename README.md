@@ -1,4 +1,20 @@
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1fab4.png" width="110" alt="Iris plant icon"/>
+
 # 🌸 Iris Species Classifier
+
+### An Intelligent Dashboard for Iris Flower Classification
+Built with Streamlit, Machine Learning & a Custom Dark UI
+
+![Accuracy](https://img.shields.io/badge/CV%20Accuracy-96.7%25-brightgreen)
+![Model](https://img.shields.io/badge/Model-KNN-blueviolet)
+![UI](https://img.shields.io/badge/UI-Dark%20Theme-1a1d27)
+![Status](https://img.shields.io/badge/Status-Complete-success)
+
+</div>
+
+---
 
 An interactive Streamlit dashboard that classifies Iris flowers into one of three species — *Setosa*, *Versicolor*, or *Virginica* — from live sepal and petal measurements, using a K-Nearest Neighbors model.
 
